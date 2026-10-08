@@ -72,8 +72,6 @@ Full Stack Developer · Coala Saúde · CS @ UFRJ
 
 ### 📊 Stats
 
-![João Pedro's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joaopedro489&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117)
-
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joaopedro489&layout=compact&theme=dark&hide_border=true&bg_color=0d1117)
 
 ---
